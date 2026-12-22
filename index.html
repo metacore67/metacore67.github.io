@@ -20,7 +20,7 @@ a.item span{display:block;color:var(--mute);font-size:.9rem}
 </style>
 </head>
 <body>
-<button id="enter">Click to enter</button>
+<button id="enter" onclick="this.remove()">Click to enter</button>
 <main>
   <h1>Metacore Hub</h1>
   <p>Mod downloads and tools. <a class="sub" href="https://youtube.com/">Subscribe on YouTube</a></p>
@@ -34,3 +34,15 @@ a.item span{display:block;color:var(--mute);font-size:.9rem}
   <p id="none" hidden>Nothing matches that search.</p>
 </main>
 <script>
+document.getElementById('search').oninput = e => {
+  const q = e.target.value.toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('.item').forEach(a => {
+    a.hidden = !a.textContent.toLowerCase().includes(q);
+    if (!a.hidden) shown++;
+  });
+  document.getElementById('none').hidden = shown > 0;
+};
+</script>
+</body>
+</html>
