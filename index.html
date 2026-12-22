@@ -10,10 +10,8 @@ main{max-width:520px;margin:auto;padding:40px 16px}
 img{width:110px;height:110px;border-radius:50%;border:3px solid #8b5cf6;box-shadow:0 0 30px #8b5cf6}
 h1{margin:12px 0;font-size:2.4rem;text-shadow:0 0 18px #8b5cf6}
 .sub{display:block;background:#e11d48;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:bold}
-input,.card{box-sizing:border-box;width:100%;margin-top:14px;padding:14px;background:#13131a;color:#fff;border:1px solid #2c2c3a;border-radius:12px;font:inherit}
+input,.card{display:block;box-sizing:border-box;width:100%;margin-top:14px;padding:14px;background:#13131a;color:#fff;border:1px solid #2c2c3a;border-radius:12px;font:inherit;text-decoration:none}
 .card:hover{border-color:#8b5cf6;box-shadow:0 0 18px #8b5cf655}
-summary{cursor:pointer;font-weight:bold}
-.card a{color:#a78bfa}
 #enter{position:fixed;inset:0;width:100%;background:#07070a;color:#fff;border:0;font-size:1.6rem;cursor:pointer}
 [hidden]{display:none!important}
 </style>
@@ -26,16 +24,7 @@ summary{cursor:pointer;font-weight:bold}
   <a class="sub" href="https://www.youtube.com/@Meta6-7?sub_confirmation=1">Subscribe on YouTube</a>
   <input id="search" type="search" placeholder="Search" aria-label="Search">
 
-      <a class="card" style="display:block;text-decoration:none;color:#fff" href="gtag.html">Gorilla Tag Root Mods</a>
-    <summary>Gorilla Tag Root Mods</summary>
-    <p>Mods for Gorilla Tag</p>
-    <a href="https://gofile.io/d/w5uzeiil">Download</a>
-    <p>Needs a rooted device. This runs as root.</p>
-    <p><code id="cmd1" style="word-break:break-all">su -c "sh '/storage/emulated/0/Download/ii-menu-quest-tag-android/run-android.sh'"</code></p>
-    <button onclick="navigator.clipboard.writeText(document.getElementById('cmd1').textContent); this.textContent='Copied!'">Copy command</button>
-  </details>
-  
-  </details>
+  <a class="card" href="gtag.html">Gorilla Tag Root Mods</a>
 </main>
 <script>
 document.getElementById('search').oninput = e => {
