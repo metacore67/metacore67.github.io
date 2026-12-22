@@ -2,11 +2,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gorilla Tag Root Mods</title>
-<body style="background:#07070a;color:#fff;font:16px/1.5 system-ui,sans-serif;text-align:center;max-width:520px;margin:auto;padding:40px 16px">
+<style>
+body{margin:0 auto;max-width:600px;padding:12px;background:#0b0a10;color:#eee;font:16px/1.5 system-ui,sans-serif}
+.box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#231e36;border:2px solid #8b5cf6;box-shadow:0 0 14px #8b5cf655;border-radius:14px;padding:16px 18px;margin-top:14px;color:#eee;text-decoration:none}
+a{color:#eee;text-decoration:none}
+small{display:block;color:#b9b4cc}
+code{word-break:break-all;font-size:.85rem}
+button{color:#eee;background:#3a3158;border:1px solid #8b5cf6;border-radius:10px;padding:6px 14px;cursor:pointer}
+h1{font-size:2.4rem;margin:8px 0 20px}
+h2{font-size:1rem;color:#b9b4cc;margin:22px 0 0}
+</style>
+<div class="box">
+  <a href="https://metacore67.github.io/">← Home</a>
+  <button onclick="navigator.clipboard.writeText(location.href); this.textContent='Copied!'">Share</button>
+</div>
+<p style="color:#a78bfa">Downloads</p>
 <h1>Gorilla Tag Root Mods</h1>
-<p><a style="color:#a78bfa" href="https://gofile.io/d/w5uzeiil">Download</a></p>
-<p>Needs a rooted device. This runs as root. Unzip into your Download folder first.</p>
-<p><code id="cmd1" style="word-break:break-all">su -c "sh '/storage/emulated/0/Download/ii-menu-quest-tag-android/run-android.sh'"</code></p>
-<button onclick="navigator.clipboard.writeText(document.getElementById('cmd1').textContent); this.textContent='Copied!'">Copy command</button>
-<p><a style="color:#a78bfa" href="index.html">Back</a></p>
-</body>
+
+<a class="box" href="https://gofile.io/d/w5uzeiil">
+  <span><b>Mod files</b><small>Unzip into your Download folder</small></span><span>↗</span>
+</a>
+
+<h2>Run (needs root)</h2>
+<div class="box">
+  <code id="cmd">su -c "sh '/storage/emulated/0/Download/ii-menu-quest-tag-android/run-android.sh'"</code>
+  <button onclick="navigator.clipboard.writeText(document.getElementById('cmd').textContent); this.textContent='Copied!'">Copy</button>
+</div>
