@@ -26,10 +26,15 @@ summary{cursor:pointer;font-weight:bold}
   <a class="sub" href="https://www.youtube.com/@Meta6-7?sub_confirmation=1">Subscribe on YouTube</a>
   <input id="search" type="search" placeholder="Search" aria-label="Search">
 
-  <details class="card">
+    <details class="card">
     <summary>Gorilla Tag Root Mods</summary>
     <p>Mods for Gorilla Tag</p>
-            <a href="https://gofile.io/d/w5uzeiil">Download</a>
+    <a href="https://gofile.io/d/w5uzeiil">Download</a>
+    <p>Needs a rooted device. This runs as root.</p>
+    <p><code id="cmd1" style="word-break:break-all">su -c "sh '/storage/emulated/0/Download/ii-menu-quest-tag-android/run-android.sh'"</code></p>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('cmd1').textContent); this.textContent='Copied!'">Copy command</button>
+  </details>
+  
   </details>
 </main>
 <script>
