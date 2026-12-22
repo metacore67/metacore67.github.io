@@ -5,46 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Metacore Hub</title>
 <style>
-:root{color-scheme:dark;--bg:#0c1022;--panel:#171e3b;--line:#2e3a6b;--text:#eef1ff;--mute:#9ca6d1;--accent:#5ee0ff}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
-main{max-width:620px;margin:auto;padding:40px 16px}
-h1{font-size:2.6rem;margin:0}
-p{color:var(--mute)}
-input{box-sizing:border-box;width:100%;padding:12px;margin:8px 0 16px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit}
-a.item{display:block;padding:14px 16px;border-bottom:1px solid var(--line);color:var(--text);text-decoration:none}
-a.item:hover,a.item:focus-visible{background:var(--panel)}
-a.item span{display:block;color:var(--mute);font-size:.9rem}
-.sub{color:var(--accent)}
-#enter{position:fixed;inset:0;background:var(--bg);color:var(--accent);border:0;font-size:1.5rem;cursor:pointer}
+body{margin:0;background:#07070a;color:#fff;font:16px/1.5 system-ui,sans-serif;text-align:center}
+main{max-width:520px;margin:auto;padding:40px 16px}
+img{width:110px;height:110px;border-radius:50%;border:3px solid #8b5cf6;box-shadow:0 0 30px #8b5cf6}
+h1{margin:12px 0;font-size:2.4rem;text-shadow:0 0 18px #8b5cf6}
+.sub{display:block;background:#e11d48;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:bold}
+input,.card{box-sizing:border-box;width:100%;margin-top:14px;padding:14px;background:#13131a;color:#fff;border:1px solid #2c2c3a;border-radius:12px;font:inherit}
+.card:hover{border-color:#8b5cf6;box-shadow:0 0 18px #8b5cf655}
+summary{cursor:pointer;font-weight:bold}
+.card a{color:#a78bfa}
+#enter{position:fixed;inset:0;width:100%;background:#07070a;color:#fff;border:0;font-size:1.6rem;cursor:pointer}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<button id="enter" onclick="this.remove()">Click to enter</button>
+<button id="enter" onclick="this.remove()">Click to Enter...</button>
 <main>
+  <img src="https://github.com/metacore67.png" alt="Metacore profile picture">
   <h1>Metacore Hub</h1>
-    <p>Mod downloads and tools. <a class="sub" href="https://www.youtube.com/@Meta6-7?sub_confirmation=1">Subscribe on YouTube</a></p>
+  <a class="sub" href="https://www.youtube.com/@Meta6-7?sub_confirmation=1">Subscribe on YouTube</a>
   <input id="search" type="search" placeholder="Search" aria-label="Search">
 
-  <!-- EDIT THESE: change the link, name and description. Copy a line to add more. -->
-      <details class="item" style="padding:14px 16px;border-bottom:1px solid var(--line)">
+  <details class="card">
     <summary>Gorilla Tag Root Mods</summary>
     <p>Mods for Gorilla Tag</p>
-    <a class="sub" href="#">Download</a>
+    <a href="#">Download</a>
   </details>
-  <a class="item" href="#">My tool<span>Short description here</span></a>
-
-  <p id="none" hidden>Nothing matches that search.</p>
 </main>
 <script>
 document.getElementById('search').oninput = e => {
   const q = e.target.value.toLowerCase();
-  let shown = 0;
-  document.querySelectorAll('.item').forEach(a => {
-    a.hidden = !a.textContent.toLowerCase().includes(q);
-    if (!a.hidden) shown++;
-  });
-  document.getElementById('none').hidden = shown > 0;
+  document.querySelectorAll('.card').forEach(c => c.hidden = !c.textContent.toLowerCase().includes(q));
 };
 </script>
 </body>
